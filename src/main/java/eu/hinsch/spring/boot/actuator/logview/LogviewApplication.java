@@ -7,6 +7,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class LogviewApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(LogviewApplication.class, args);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }
